@@ -1,0 +1,65 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.gallery {
+    display: flex;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ข้อ 1.1.1 เรียงรูปแนวนอน */
+.mode1 .gallery {
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* ข้อ 1.1.2 อยู่กลางหน้าจอ */
+.mode2 .gallery {
+    justify-content: center;
+    align-items: center;
+}
+
+.mode2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ข้อ 1.1.3 เรียงแนวตั้งกลางหน้าจอ */
+.mode3 .gallery {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mode3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ข้อ 1.1.4 รูปอยู่มุมล่างซ้าย */
+.mode4 .gallery img {
+    display: none;
+}
+
+.mode4 .gallery img:first-child {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
